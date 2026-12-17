@@ -1,0 +1,31 @@
+{
+  "model": "COMSOL chip_cooling tutorial model, study 1 (no radiation)",
+  "cases": 6,
+  "max_temperature_k": 393.1410460172763,
+  "max_temperature_c": 119.99104601727635,
+  "min_temperature_k": 291.5575200160198,
+  "max_activation_factor": 7.528424716431529,
+  "min_b10_life_h": 431.15639486444667,
+  "max_failure_probability_mission": 1.0,
+  "sensitivity": {
+    "activation_energy_range": [
+      0.5,
+      0.9
+    ],
+    "weibull_beta_range": [
+      1.5,
+      2.5
+    ],
+    "worst_b10_range_h": [
+      166.44123286405454,
+      961.2889104042358
+    ]
+  },
+  "assumptions": {
+    "reference_temperature_c": 85.0,
+    "activation_energy_ev": 0.7,
+    "weibull_beta": 2.0,
+    "reference_eta_h": 10000.0,
+    "mission_time_h": 8760.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "geometry": "2D silicon die / solder / FR4 substrate, 20 mm thickness",
+  "cases": 6,
+  "power_range_w": [
+    0.5,
+    2.0
+  ],
+  "max_temperature_c_range": [
+    25.000000000000057,
+    125.00000000000011
+  ],
+  "max_von_mises_mpa_range": [
+    8.010362826069523,
+    168.2176193474588
+  ]
+}

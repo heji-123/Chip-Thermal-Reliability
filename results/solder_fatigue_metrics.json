@@ -1,0 +1,12 @@
+{
+  "model": "COMSOL Fatigue Module: viscoplastic_solder_joints_fatigue.mph",
+  "method": "Darveaux energy-based fatigue model",
+  "full_model_min_cycles_to_failure": 58180.84561086,
+  "submodel_cycles_to_failure_1": 80937.14548742,
+  "submodel_cycles_to_failure_2": 9195.23180282,
+  "parameters": {
+    "T0": "20[degC]",
+    "lcrack": "2.6457e-4[in]",
+    "note": "BGA reference model, used as a fatigue baseline"
+  }
+}
